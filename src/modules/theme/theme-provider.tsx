@@ -19,8 +19,13 @@ const getInitialTheme = (): Theme => {
   }
 };
 
-export const ThemeProvider: FC<PropsWithChildren> = ({ children }) => {
-  const [theme, setTheme] = useState<Theme>(getInitialTheme());
+export interface ThemeProviderProps extends PropsWithChildren {
+  /** Overrides the theme stored in localStorage (used by Storybook). */
+  initialTheme?: Theme;
+}
+
+export const ThemeProvider: FC<ThemeProviderProps> = ({ children, initialTheme }) => {
+  const [theme, setTheme] = useState<Theme>(() => initialTheme ?? getInitialTheme());
 
   const switchTheme = useCallback(() => {
     setTheme((currentTheme) => (currentTheme === 'light' ? 'dark' : 'light'));

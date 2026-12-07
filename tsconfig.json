@@ -8,13 +8,15 @@
     "jsx": "react-jsx",
     "allowJs": true,
     "resolveJsonModule": true,
+    "skipLibCheck": true,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
     "paths": {
       "@public/*": ["./public/*"],
-      "@common/*": ["./src/common/*"],
+      "@app/*": ["./src/app/*"],
+      "@pages/*": ["./src/pages/*"],
       "@modules/*": ["./src/modules/*"],
-      "@pages/*": ["./src/pages/*"]
+      "@common/*": ["./src/common/*"]
     }
   },
   "include": ["src/**/*"],
