@@ -1,6 +1,6 @@
-import webpack from "webpack";
+import webpack from 'webpack';
 
-export const buildDevServer = (port: number): webpack.Configuration["devServer"] => {
+export const buildDevServer = (port: number): webpack.Configuration['devServer'] => {
   return {
     port,
     historyApiFallback: true,

@@ -25,7 +25,7 @@ export const Header: FC<NavbarProps> = ({ className }) => {
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
-          stroke-width="2"
+          strokeWidth="2"
         >
           <path data-dc-tpl="8" d="M3 6h18M3 12h18M3 18h18"></path>
         </svg>

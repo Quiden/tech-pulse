@@ -24,9 +24,14 @@ export const buildPlugins = (htmlPath: BuildPaths['html'], isDev: boolean): webp
     new webpack.DefinePlugin({
       __IS_DEV__: JSON.stringify(isDev),
     }),
-    new BundleAnalyzerPlugin({
-      openAnalyzer: false,
-    }),
-    ...(isDev ? [new ReactRefreshWebpackPlugin({ overlay: false })] : []),
+    ...(isDev
+      ? [new ReactRefreshWebpackPlugin({ overlay: false })]
+      : [
+          new BundleAnalyzerPlugin({
+            analyzerMode: 'static',
+            reportFilename: '../reports/bundle-report.html',
+            openAnalyzer: false,
+          }),
+        ]),
   ];
 };
