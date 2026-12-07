@@ -6,5 +6,7 @@ node_modules
 .env
 
 /build
+/reports
+.DS_Store
 *storybook.log
 storybook-static

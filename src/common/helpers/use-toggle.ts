@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState } from 'react';
 
 export const useToggle = (initialState: boolean | (() => boolean) = false) => {
   const [state, setState] = useState(initialState);

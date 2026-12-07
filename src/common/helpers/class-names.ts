@@ -2,23 +2,23 @@ type ClassNameConditions = Record<string, boolean | string>;
 
 const parseValue = (value: string | ClassNameConditions | undefined) => {
   if (!value) {
-    return "";
+    return '';
   }
 
-  if (typeof value === "string") {
+  if (typeof value === 'string') {
     return value;
   }
 
-  if (typeof value !== "object") {
-    return "";
+  if (typeof value !== 'object') {
+    return '';
   }
 
   return Object.entries(value)
     .filter(([_, value]) => Boolean(value))
     .map(([key]) => key)
-    .join(" ");
+    .join(' ');
 };
 
 export const classNames = (...classNames: (string | ClassNameConditions | undefined)[]) => {
-  return classNames.map(parseValue).filter(Boolean).join(" ");
+  return classNames.map(parseValue).filter(Boolean).join(' ');
 };

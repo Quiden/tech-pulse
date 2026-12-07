@@ -12,6 +12,7 @@ export default defineConfig({
       'unknown',
     ],
   },
+  ignorePatterns: ['src/common/config/i18n/resources.d.ts', 'src/app/router/routeTree.gen.ts'],
   printWidth: 120,
   singleQuote: true,
 });
