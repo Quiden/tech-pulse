@@ -11,6 +11,7 @@ export const buildResolvers = (srcPath: string): webpack.Configuration['resolve'
       '@common': path.resolve(srcPath, 'common'),
       '@modules': path.resolve(srcPath, 'modules'),
       '@pages': path.resolve(srcPath, 'pages'),
+      '@app': path.resolve(srcPath, 'app'),
     },
   };
 };
